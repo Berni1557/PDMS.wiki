@@ -1,4 +1,4 @@
-# PDMS - Private Document System
+# PDMS - Private Document Management System
 
 ## Management
 Mindmap was created with GanttProject: http://www.ganttproject.biz/download
