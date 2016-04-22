@@ -13,7 +13,7 @@ FreeMind is available for Linux and Windows.
 
 OS: Ubuntu 15.10
 
-IDE: Eclipse Version: Mars.2 Release (4.5.2), Build id: 20160218-0600
+IDE: Eclipse Mars.2 Release (4.5.2), Build id 20160218-0600
 
 SDK: [Replicant 4.2 0001 SDK](http://redmine.replicant.us/projects/replicant/wiki/ReplicantSDK)
 
