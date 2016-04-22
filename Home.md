@@ -7,4 +7,18 @@ GanttProject is available for Linux and Windows.
 
 Timetable was created with FreeMind: https://wiki.ubuntuusers.de/Mind_Map/
 
-FreeMind is available for Linux and Windows-
+FreeMind is available for Linux and Windows.
+
+## System setup
+
+OS: Ubuntu 15.10
+
+IDE: Eclipse Version: Mars.2 Release (4.5.2), Build id: 20160218-0600
+
+SDK: [Replicant 4.2 0001 SDK](http://redmine.replicant.us/projects/replicant/wiki/ReplicantSDK)
+
+Tools: [ADT 21.1.0](dl.google.com/android/ADT-21.1.0.zip)
+- Android DDMS 21.1.0.v201302060044-569685
+- Android Development Tools 21.1.0.v201302060044-569685
+
+Setup instructions: see [Replicant wiki](http://redmine.replicant.us/projects/replicant/wiki/SDK)
