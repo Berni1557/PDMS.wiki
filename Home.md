@@ -29,7 +29,9 @@ Setup instructions: see [Replicant wiki](http://redmine.replicant.us/projects/re
 
 [OpenCV4Android] (http://docs.opencv.org/2.4/doc/tutorials/introduction/android_binary_package/O4A_SDK.html)
 
-OpenCV4Android works with Replicant! Accept one newer Camera class "android.hardware.camera2", which replaces the Camera class 
+OpenCV4Android works with Replicant! 
+
+Accept one newer Camera class "android.hardware.camera2", which replaces the Camera class 
 
 Doku: replicant-sdk_linux-x86/docs/reference/android/hardware/package-summary.html
 
@@ -47,6 +49,6 @@ Fix:
 - Unzip
 - Set eclipse cpp compiler path to ndk-stack
 
-
+Seems to be a nice lib for image capturing and image preprocessing.
 
 
