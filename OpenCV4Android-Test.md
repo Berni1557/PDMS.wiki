@@ -1,6 +1,6 @@
 [OpenCV for Android, Version 3.1] (http://opencv.org/downloads.html)
 
-[OpenCV4Android] (http://docs.opencv.org/2.4/doc/tutorials/introduction/android_binary_package/O4A_SDK.html)
+Setup instructions: see [OpenCV4Android] (http://docs.opencv.org/2.4/doc/tutorials/introduction/android_binary_package/O4A_SDK.html)
 
 OpenCV4Android works with Replicant! 
 
