@@ -26,4 +26,14 @@ Setup instructions: see [Replicant wiki](http://redmine.replicant.us/projects/re
 ## OpenCV4Android Test
 
 [OpenCV4Android] (http://docs.opencv.org/2.4/doc/tutorials/introduction/android_binary_package/O4A_SDK.html)
-OpenCV4Android works with Replicant
+
+- Import OpenCV Samples in eclipse
+- Uncomment Camera2Renderer.java file in OpenCV Library - 3.1.0 project
+- Replace line 53:56 in CameraGLSurfaceView.java with "mRenderer = new CameraRenderer(this);"
+- 
+
+OpenCV4Android works with Replicant! Accept one newer Camera class, which is not necessary...
+Fix: Uncomment 
+
+OpenCV for Android, Version 3.1: http://opencv.org/downloads.html
+
