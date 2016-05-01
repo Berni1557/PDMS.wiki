@@ -29,5 +29,5 @@ Setup instructions: see [Replicant wiki](http://redmine.replicant.us/projects/re
 
 OpenCV4Android works with Replicant! 
 
-OpenCV4Android Test [OpenCV4Android Test](https://github.com/Berni1557/PDMS/wiki/TestPage)
+[OpenCV4Android Test](https://github.com/Berni1557/PDMS/wiki/OpenCV4Android Test)
 
