@@ -22,3 +22,8 @@ Tools: [ADT 21.1.0](dl.google.com/android/ADT-21.1.0.zip)
 - Android Development Tools 21.1.0.v201302060044-569685
 
 Setup instructions: see [Replicant wiki](http://redmine.replicant.us/projects/replicant/wiki/SDK)
+
+## OpenCV4Android Test
+
+[OpenCV4Android] (http://docs.opencv.org/2.4/doc/tutorials/introduction/android_binary_package/O4A_SDK.html)
+OpenCV4Android works with Replicant
